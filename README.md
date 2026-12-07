@@ -34,6 +34,10 @@ The existing work has been preserved.
 
 **This project is temporarily paused because we could not establish a reliable connection to Google Gemini. It has not been abandoned and will be revisited later.**
 
+![](zendesk.png)
+![](make_1.png)
+![](make_2.png)
+![](make_3.png)
 ---
 
 ## 2. Why Not Just Use Zendesk on Its Own?
