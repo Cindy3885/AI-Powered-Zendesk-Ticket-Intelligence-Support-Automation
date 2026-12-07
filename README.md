@@ -640,7 +640,7 @@ Only After Human Review
 
 ### Zapier Workflow Screenshot
 
-![Zapier Workflow](zapier_workflow.png)
+![Zapier Workflow](zapier_workfow.png)
 
 ### Published Zap Screenshot
 
